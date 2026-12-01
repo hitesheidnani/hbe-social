@@ -268,5 +268,48 @@
    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533479497569017859/",
    "at": "2026-12-01T16:06:49+05:30"
   }
+ },
+ "feature": {
+  "instagram": {
+   "ok": true,
+   "id": "18132887741316184",
+   "url": "https://www.instagram.com/p/DgZ8dzuj8tJ/",
+   "at": "2026-12-01T17:38:32+05:30"
+  },
+  "instagram_story": {
+   "ok": true,
+   "id": "17995006451861783",
+   "at": "2026-12-01T17:38:32+05:30"
+  },
+  "facebook": {
+   "ok": true,
+   "id": "1610477555472993_122113702131546038",
+   "url": "https://www.facebook.com/1610477555472993_122113702131546038",
+   "at": "2026-12-01T17:38:32+05:30"
+  },
+  "linkedin": {
+   "ok": true,
+   "id": "urn:li:ugcPost:7533502443830202368",
+   "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533502443830202368/",
+   "at": "2026-12-01T17:38:32+05:30"
+  }
+ },
+ "news_cccf8c": {
+  "instagram": {
+   "ok": false,
+   "error": "Instagram API: Only photo or video can be accepted as media type. (code 9004, subcode 2207052)",
+   "at": "2026-12-01T17:39:11+05:30"
+  },
+  "facebook": {
+   "ok": false,
+   "error": "Instagram API: Missing or invalid image file (code 324, subcode 2069019)",
+   "at": "2026-12-01T17:39:11+05:30"
+  },
+  "linkedin": {
+   "ok": true,
+   "id": "urn:li:share:7533502455750287361",
+   "url": "https://www.linkedin.com/feed/update/urn:li:share:7533502455750287361/",
+   "at": "2026-12-01T17:39:08+05:30"
+  }
  }
 }
