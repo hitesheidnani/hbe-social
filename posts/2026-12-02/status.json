@@ -293,5 +293,43 @@
    "id": "18102011480396007",
    "at": "2026-12-02T17:20:56+05:30"
   }
+ },
+ "feature": {
+  "instagram": {
+   "ok": true,
+   "id": "17913402987667793",
+   "url": "https://www.instagram.com/p/DgcgdFtm7r9/",
+   "at": "2026-12-02T17:31:37+05:30"
+  },
+  "instagram_story": {
+   "ok": true,
+   "id": "18119055167587784",
+   "at": "2026-12-02T17:31:37+05:30"
+  },
+  "facebook": {
+   "ok": true,
+   "id": "1610477555472993_122114116269546038",
+   "url": "https://www.facebook.com/1610477555472993_122114116269546038",
+   "at": "2026-12-02T17:31:37+05:30"
+  },
+  "linkedin": {
+   "ok": true,
+   "id": "urn:li:share:7533863078648602624",
+   "url": "https://www.linkedin.com/feed/update/urn:li:share:7533863078648602624/",
+   "at": "2026-12-02T17:31:37+05:30"
+  },
+  "instagram_reel": {
+   "ok": true,
+   "id": "17962466733015816",
+   "url": "https://www.instagram.com/reel/DgcgiY6JKS_/",
+   "at": "2026-12-02T17:31:37+05:30"
+  },
+  "youtube": {
+   "ok": true,
+   "id": "TrHKGeM3Ik0",
+   "url": "https://youtube.com/shorts/TrHKGeM3Ik0",
+   "privacy": "public",
+   "at": "2026-12-02T17:31:37+05:30"
+  }
  }
 }
