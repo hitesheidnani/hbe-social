@@ -180,5 +180,30 @@
    "url": "https://www.linkedin.com/feed/update/urn:li:share:7534486720294150144/",
    "at": "2026-12-04T10:49:50+05:30"
   }
+ },
+ "market": {
+  "instagram": {
+   "ok": true,
+   "id": "18112375583106264",
+   "url": "https://www.instagram.com/p/Dgg9RR7DVyS/",
+   "at": "2026-12-04T11:00:22+05:30"
+  },
+  "instagram_story": {
+   "ok": false,
+   "error": "Instagram API: Media ID is not available (code 9007, subcode 2207027)",
+   "at": "2026-12-04T11:00:22+05:30"
+  },
+  "facebook": {
+   "ok": true,
+   "id": "1610477555472993_122114752833546038",
+   "url": "https://www.facebook.com/1610477555472993_122114752833546038",
+   "at": "2026-12-04T11:00:22+05:30"
+  },
+  "linkedin": {
+   "ok": true,
+   "id": "urn:li:share:7534489356594741248",
+   "url": "https://www.linkedin.com/feed/update/urn:li:share:7534489356594741248/",
+   "at": "2026-12-04T11:00:22+05:30"
+  }
  }
 }
