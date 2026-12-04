@@ -33,6 +33,14 @@
   "as_reel": true
  },
  {
+  "slot": "news_69e4d3",
+  "time_ist": "10:28",
+  "kind": "news",
+  "image": "posts/2026-12-04/9_news_69e4d3.jpg",
+  "story_image": "posts/2026-12-04/9_news_69e4d3_story.jpg",
+  "caption": "🇮🇳 Monetary Policy Statement, 2026-27 Resolution of the Monetary Policy Committee December 2 to 4, 2026\n\nSource: Reserve Bank of India (official release).\nRead the full text: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116\n\nWe share official announcements as published, without commentary.\n\n⚠️ For educational purposes only. Not investment advice.\nHBE Capital\n\n#rbi #monetarypolicy #reporate #indianeconomy #investing"
+ },
+ {
   "slot": "market",
   "time_ist": "11:00",
   "kind": "heatmap",
