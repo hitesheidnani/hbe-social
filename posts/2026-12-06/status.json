@@ -48,5 +48,37 @@
    "url": "https://www.linkedin.com/feed/update/urn:li:share:7535184405187883008/",
    "at": "2026-12-06T09:02:12+05:30"
   }
+ },
+ "tweet_am": {
+  "instagram": {
+   "ok": true,
+   "id": "17895758970686385",
+   "url": "https://www.instagram.com/reel/DgmATCWM5eF/",
+   "at": "2026-12-06T10:02:57+05:30"
+  },
+  "instagram_story": {
+   "ok": true,
+   "id": "18444903289183059",
+   "at": "2026-12-06T10:02:57+05:30"
+  },
+  "facebook": {
+   "ok": true,
+   "id": "1610477555472993_122115417669546038",
+   "url": "https://www.facebook.com/1610477555472993_122115417669546038",
+   "at": "2026-12-06T10:02:57+05:30"
+  },
+  "linkedin": {
+   "ok": true,
+   "id": "urn:li:share:7535199835432542208",
+   "url": "https://www.linkedin.com/feed/update/urn:li:share:7535199835432542208/",
+   "at": "2026-12-06T10:02:57+05:30"
+  },
+  "youtube": {
+   "ok": true,
+   "id": "w4l3R6S7wrs",
+   "url": "https://youtube.com/shorts/w4l3R6S7wrs",
+   "privacy": "public",
+   "at": "2026-12-06T10:02:57+05:30"
+  }
  }
 }
