@@ -105,5 +105,43 @@
    "url": "https://www.linkedin.com/feed/update/urn:li:share:7535577867158732800/",
    "at": "2026-12-07T11:05:47+05:30"
   }
+ },
+ "long": {
+  "instagram": {
+   "ok": true,
+   "id": "17918188743503145",
+   "url": "https://www.instagram.com/p/Dgo2wDJjTlj/",
+   "at": "2026-12-07T12:37:20+05:30"
+  },
+  "instagram_story": {
+   "ok": true,
+   "id": "18122539067165253",
+   "at": "2026-12-07T12:37:20+05:30"
+  },
+  "facebook": {
+   "ok": true,
+   "id": "1610477555472993_122115846777546038",
+   "url": "https://www.facebook.com/1610477555472993_122115846777546038",
+   "at": "2026-12-07T12:37:20+05:30"
+  },
+  "linkedin": {
+   "ok": true,
+   "id": "urn:li:share:7535600927148335104",
+   "url": "https://www.linkedin.com/feed/update/urn:li:share:7535600927148335104/",
+   "at": "2026-12-07T12:37:20+05:30"
+  },
+  "instagram_reel": {
+   "ok": true,
+   "id": "18108387221648105",
+   "url": "https://www.instagram.com/reel/Dgo20yCqvHR/",
+   "at": "2026-12-07T12:37:20+05:30"
+  },
+  "youtube": {
+   "ok": true,
+   "id": "7FhqikcwMLk",
+   "url": "https://youtube.com/shorts/7FhqikcwMLk",
+   "privacy": "public",
+   "at": "2026-12-07T12:37:20+05:30"
+  }
  }
 }
