@@ -259,20 +259,27 @@
  },
  "news_7853ef": {
   "instagram": {
-   "ok": false,
-   "error": "Instagram API: Only photo or video can be accepted as media type. (code 9004, subcode 2207052)",
-   "at": "2026-12-07T17:53:26+05:30"
+   "ok": true,
+   "id": "18085009772742777",
+   "url": "https://www.instagram.com/p/DgpcE5wFzZv/",
+   "at": "2026-12-07T18:03:30+05:30"
   },
   "facebook": {
-   "ok": false,
-   "error": "Instagram API: Missing or invalid image file (code 324, subcode 2069019)",
-   "at": "2026-12-07T17:53:26+05:30"
+   "ok": true,
+   "id": "1610477555472993_122115929523546038",
+   "url": "https://www.facebook.com/1610477555472993_122115929523546038",
+   "at": "2026-12-07T18:03:30+05:30"
   },
   "linkedin": {
    "ok": true,
    "id": "urn:li:share:7535680364371918848",
    "url": "https://www.linkedin.com/feed/update/urn:li:share:7535680364371918848/",
    "at": "2026-12-07T17:53:23+05:30"
+  },
+  "instagram_story": {
+   "ok": true,
+   "id": "18128184313936359",
+   "at": "2026-12-07T18:03:30+05:30"
   }
  }
 }
