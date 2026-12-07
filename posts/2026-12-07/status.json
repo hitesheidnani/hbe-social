@@ -376,5 +376,30 @@
    "privacy": "public",
    "at": "2026-12-07T20:05:58+05:30"
   }
+ },
+ "us_wisdom": {
+  "instagram": {
+   "ok": true,
+   "id": "18096117416288046",
+   "url": "https://www.instagram.com/p/Dgp0lcgFyzj/",
+   "at": "2026-12-07T21:37:39+05:30"
+  },
+  "instagram_story": {
+   "ok": false,
+   "error": "Instagram API: The requested resource does not exist (code 24, subcode 2207006)",
+   "at": "2026-12-07T21:37:39+05:30"
+  },
+  "facebook": {
+   "ok": true,
+   "id": "1610477555472993_122115985305546038",
+   "url": "https://www.facebook.com/1610477555472993_122115985305546038",
+   "at": "2026-12-07T21:37:39+05:30"
+  },
+  "linkedin": {
+   "ok": true,
+   "id": "urn:li:share:7535736878373756928",
+   "url": "https://www.linkedin.com/feed/update/urn:li:share:7535736878373756928/",
+   "at": "2026-12-07T21:37:39+05:30"
+  }
  }
 }
