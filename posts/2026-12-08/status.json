@@ -328,20 +328,27 @@
  },
  "news_9b1acd": {
   "instagram": {
-   "ok": false,
-   "error": "Instagram API: Only photo or video can be accepted as media type. (code 9004, subcode 2207052)",
-   "at": "2026-12-08T19:08:39+05:30"
+   "ok": true,
+   "id": "17919374319517026",
+   "url": "https://www.instagram.com/p/DgsJfRnl7G_/",
+   "at": "2026-12-08T19:18:47+05:30"
   },
   "facebook": {
-   "ok": false,
-   "error": "Instagram API: Missing or invalid image file (code 324, subcode 2069019)",
-   "at": "2026-12-08T19:08:39+05:30"
+   "ok": true,
+   "id": "1610477555472993_122116319721546038",
+   "url": "https://www.facebook.com/1610477555472993_122116319721546038",
+   "at": "2026-12-08T19:18:47+05:30"
   },
   "linkedin": {
    "ok": true,
    "id": "urn:li:share:7536061696197627906",
    "url": "https://www.linkedin.com/feed/update/urn:li:share:7536061696197627906/",
    "at": "2026-12-08T19:08:39+05:30"
+  },
+  "instagram_story": {
+   "ok": false,
+   "error": "Instagram API: Media ID is not available (code 9007, subcode 2207027)",
+   "at": "2026-12-08T19:18:47+05:30"
   }
  }
 }
