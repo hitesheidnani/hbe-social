@@ -193,5 +193,30 @@
    "id": "18365818522218294",
    "at": "2026-12-08T13:32:12+05:30"
   }
+ },
+ "edu": {
+  "instagram": {
+   "ok": true,
+   "id": "18014898020989903",
+   "url": "https://www.instagram.com/p/DgrsNDil2E9/",
+   "at": "2026-12-08T15:02:53+05:30"
+  },
+  "instagram_story": {
+   "ok": false,
+   "error": "Instagram API: Media ID is not available (code 9007, subcode 2207027)",
+   "at": "2026-12-08T15:02:53+05:30"
+  },
+  "facebook": {
+   "ok": true,
+   "id": "1610477555472993_122116259547546038",
+   "url": "https://www.facebook.com/1610477555472993_122116259547546038",
+   "at": "2026-12-08T15:02:53+05:30"
+  },
+  "linkedin": {
+   "ok": true,
+   "id": "urn:li:share:7535999949939847169",
+   "url": "https://www.linkedin.com/feed/update/urn:li:share:7535999949939847169/",
+   "at": "2026-12-08T15:02:53+05:30"
+  }
  }
 }
