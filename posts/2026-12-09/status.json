@@ -306,5 +306,23 @@
    "privacy": "public",
    "at": "2026-12-09T17:39:22+05:30"
   }
+ },
+ "news_f13424": {
+  "instagram": {
+   "ok": false,
+   "error": "Instagram API: Only photo or video can be accepted as media type. (code 9004, subcode 2207052)",
+   "at": "2026-12-09T17:50:40+05:30"
+  },
+  "facebook": {
+   "ok": false,
+   "error": "Instagram API: Missing or invalid image file (code 324, subcode 2069019)",
+   "at": "2026-12-09T17:50:40+05:30"
+  },
+  "linkedin": {
+   "ok": true,
+   "id": "urn:li:share:7536404446520610816",
+   "url": "https://www.linkedin.com/feed/update/urn:li:share:7536404446520610816/",
+   "at": "2026-12-09T17:50:37+05:30"
+  }
  }
 }
