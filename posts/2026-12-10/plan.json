@@ -1,5 +1,21 @@
 [
  {
+  "slot": "news_9ceda2",
+  "time_ist": "07:02",
+  "kind": "news",
+  "image": "posts/2026-12-10/9_news_9ceda2.jpg",
+  "story_image": "posts/2026-12-10/9_news_9ceda2_story.jpg",
+  "caption": "🇺🇸 Federal Reserve issues FOMC statement\n\nSource: US Federal Reserve (official release).\nRead the full text: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm\n\nWe share official announcements as published, without commentary.\n\n⚠️ For educational purposes only. Not investment advice.\nHBE Capital\n\n#federalreserve #fomc #interestrates #usmarkets #investing"
+ },
+ {
+  "slot": "news_068378",
+  "time_ist": "07:02",
+  "kind": "news",
+  "image": "posts/2026-12-10/9_news_068378.jpg",
+  "story_image": "posts/2026-12-10/9_news_068378_story.jpg",
+  "caption": "🇺🇸 Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting\n\nSource: US Federal Reserve (official release).\nRead the full text: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm\n\nWe share official announcements as published, without commentary.\n\n⚠️ For educational purposes only. Not investment advice.\nHBE Capital\n\n#federalreserve #fomc #interestrates #usmarkets #investing"
+ },
+ {
   "slot": "update",
   "time_ist": "08:00",
   "kind": "update",
