@@ -53,12 +53,13 @@
   "instagram": {
    "ok": false,
    "error": "Instagram API: An unknown error has occurred. (code 1, subcode None)",
-   "at": "2026-12-14T11:09:26+05:30"
+   "at": "2026-12-14T11:20:31+05:30"
   },
   "facebook": {
-   "ok": false,
-   "error": "Instagram API: An unexpected error has occurred. Please retry your request later. (code 2, subcode None)",
-   "at": "2026-12-14T11:09:26+05:30"
+   "ok": true,
+   "id": "1610477555472993_122118633993546038",
+   "url": "https://www.facebook.com/1610477555472993_122118633993546038",
+   "at": "2026-12-14T11:20:11+05:30"
   },
   "linkedin": {
    "ok": true,
