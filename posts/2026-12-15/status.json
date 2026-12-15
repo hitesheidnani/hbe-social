@@ -105,5 +105,30 @@
    "privacy": "public",
    "at": "2026-12-15T10:06:53+05:30"
   }
+ },
+ "market": {
+  "instagram": {
+   "ok": true,
+   "id": "18107563481417368",
+   "url": "https://www.instagram.com/p/Dg9S9LpDd_2/",
+   "at": "2026-12-15T11:08:36+05:30"
+  },
+  "instagram_story": {
+   "ok": true,
+   "id": "18423949576087387",
+   "at": "2026-12-15T11:08:36+05:30"
+  },
+  "facebook": {
+   "ok": true,
+   "id": "1610477555472993_122118961353546038",
+   "url": "https://www.facebook.com/1610477555472993_122118961353546038",
+   "at": "2026-12-15T11:08:36+05:30"
+  },
+  "linkedin": {
+   "ok": true,
+   "id": "urn:li:share:7538477716455497728",
+   "url": "https://www.linkedin.com/feed/update/urn:li:share:7538477716455497728/",
+   "at": "2026-12-15T11:08:36+05:30"
+  }
  }
 }
