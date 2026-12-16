@@ -73,5 +73,37 @@
    "url": "https://www.linkedin.com/feed/update/urn:li:share:7538807801481973760/",
    "at": "2026-12-16T09:00:09+05:30"
   }
+ },
+ "tweet_am": {
+  "instagram": {
+   "ok": true,
+   "id": "18173380945469167",
+   "url": "https://www.instagram.com/reel/Dg_wBsOvp5M/",
+   "at": "2026-12-16T10:01:03+05:30"
+  },
+  "instagram_story": {
+   "ok": false,
+   "error": "Instagram API: An unexpected error has occurred. Please retry your request later. (code 2, subcode None)",
+   "at": "2026-12-16T10:01:03+05:30"
+  },
+  "facebook": {
+   "ok": true,
+   "id": "1610477555472993_122119296207546038",
+   "url": "https://www.facebook.com/1610477555472993_122119296207546038",
+   "at": "2026-12-16T10:01:03+05:30"
+  },
+  "linkedin": {
+   "ok": true,
+   "id": "urn:li:share:7538823168581521408",
+   "url": "https://www.linkedin.com/feed/update/urn:li:share:7538823168581521408/",
+   "at": "2026-12-16T10:01:03+05:30"
+  },
+  "youtube": {
+   "ok": true,
+   "id": "Q_XcPkSo61Q",
+   "url": "https://youtube.com/shorts/Q_XcPkSo61Q",
+   "privacy": "public",
+   "at": "2026-12-16T10:01:03+05:30"
+  }
  }
 }
