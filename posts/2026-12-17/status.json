@@ -413,5 +413,30 @@
    "url": "https://www.linkedin.com/feed/update/urn:li:share:7539360849220726784/",
    "at": "2026-12-17T21:37:58+05:30"
   }
+ },
+ "mindset": {
+  "instagram": {
+   "ok": true,
+   "id": "18133152866313235",
+   "url": "https://www.instagram.com/p/DhDrhJDDsBw/",
+   "at": "2026-12-17T22:38:40+05:30"
+  },
+  "instagram_story": {
+   "ok": true,
+   "id": "18127919675517107",
+   "at": "2026-12-17T22:38:40+05:30"
+  },
+  "facebook": {
+   "ok": true,
+   "id": "1610477555472993_122119702941546038",
+   "url": "https://www.facebook.com/1610477555472993_122119702941546038",
+   "at": "2026-12-17T22:38:40+05:30"
+  },
+  "linkedin": {
+   "ok": true,
+   "id": "urn:li:share:7539376127329431552",
+   "url": "https://www.linkedin.com/feed/update/urn:li:share:7539376127329431552/",
+   "at": "2026-12-17T22:38:40+05:30"
+  }
  }
 }
