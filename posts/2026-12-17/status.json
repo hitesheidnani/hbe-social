@@ -78,7 +78,7 @@
   "instagram": {
    "ok": false,
    "error": "Reel upload failed: b'{\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}'",
-   "at": "2026-12-17T10:03:06+05:30"
+   "at": "2026-12-17T10:14:51+05:30"
   },
   "facebook": {
    "ok": true,
