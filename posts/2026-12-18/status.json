@@ -424,5 +424,30 @@
    "privacy": "public",
    "at": "2026-12-18T20:01:06+05:30"
   }
+ },
+ "us_wisdom": {
+  "instagram": {
+   "ok": true,
+   "id": "18138966616673513",
+   "url": "https://www.instagram.com/p/DhGI1PZoIov/",
+   "at": "2026-12-18T21:33:18+05:30"
+  },
+  "instagram_story": {
+   "ok": true,
+   "id": "18115611332353670",
+   "at": "2026-12-18T21:33:18+05:30"
+  },
+  "facebook": {
+   "ok": true,
+   "id": "1610477555472993_122119953387546038",
+   "url": "https://www.facebook.com/1610477555472993_122119953387546038",
+   "at": "2026-12-18T21:33:18+05:30"
+  },
+  "linkedin": {
+   "ok": true,
+   "id": "urn:li:share:7539722096269139969",
+   "url": "https://www.linkedin.com/feed/update/urn:li:share:7539722096269139969/",
+   "at": "2026-12-18T21:33:18+05:30"
+  }
  }
 }
