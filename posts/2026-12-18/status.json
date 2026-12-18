@@ -387,5 +387,42 @@
    "url": "https://www.linkedin.com/feed/update/urn:li:share:7539685947760619521/",
    "at": "2026-12-18T19:09:45+05:30"
   }
+ },
+ "short": {
+  "instagram": {
+   "ok": true,
+   "id": "17923178184544295",
+   "url": "https://www.instagram.com/p/DhF-R7Fjin4/",
+   "at": "2026-12-18T20:01:06+05:30"
+  },
+  "instagram_story": {
+   "ok": true,
+   "id": "18074853071518916",
+   "at": "2026-12-18T20:01:06+05:30"
+  },
+  "facebook": {
+   "ok": true,
+   "id": "1610477555472993_122119925367546038",
+   "url": "https://www.facebook.com/1610477555472993_122119925367546038",
+   "at": "2026-12-18T20:01:06+05:30"
+  },
+  "linkedin": {
+   "ok": true,
+   "id": "urn:li:share:7539698915365765121",
+   "url": "https://www.linkedin.com/feed/update/urn:li:share:7539698915365765121/",
+   "at": "2026-12-18T20:01:06+05:30"
+  },
+  "instagram_reel": {
+   "ok": false,
+   "error": "Reel upload failed: b'{\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}'",
+   "at": "2026-12-18T20:01:06+05:30"
+  },
+  "youtube": {
+   "ok": true,
+   "id": "CMk8jEyNqR0",
+   "url": "https://youtube.com/shorts/CMk8jEyNqR0",
+   "privacy": "public",
+   "at": "2026-12-18T20:01:06+05:30"
+  }
  }
 }
