@@ -1,1 +1,27 @@
-{}
+{
+ "update": {
+  "instagram": {
+   "ok": true,
+   "id": "17978374962186523",
+   "url": "https://www.instagram.com/p/DhJ1p_dkUAz/",
+   "at": "2026-12-20T08:02:42+05:30"
+  },
+  "instagram_story": {
+   "ok": true,
+   "id": "18112877858203976",
+   "at": "2026-12-20T08:02:42+05:30"
+  },
+  "facebook": {
+   "ok": true,
+   "id": "1610477555472993_122120291481546038",
+   "url": "https://www.facebook.com/1610477555472993_122120291481546038",
+   "at": "2026-12-20T08:02:42+05:30"
+  },
+  "linkedin": {
+   "ok": true,
+   "id": "urn:li:share:7540242837469261824",
+   "url": "https://www.linkedin.com/feed/update/urn:li:share:7540242837469261824/",
+   "at": "2026-12-20T08:02:42+05:30"
+  }
+ }
+}
