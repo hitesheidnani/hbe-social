@@ -23,5 +23,30 @@
    "url": "https://www.linkedin.com/feed/update/urn:li:share:7540605531284008961/",
    "at": "2026-12-21T08:03:51+05:30"
   }
+ },
+ "psych": {
+  "instagram": {
+   "ok": true,
+   "id": "17963668518280001",
+   "url": "https://www.instagram.com/p/DhMhiRlicgB/",
+   "at": "2026-12-21T09:04:36+05:30"
+  },
+  "instagram_story": {
+   "ok": true,
+   "id": "18101768015142821",
+   "at": "2026-12-21T09:04:36+05:30"
+  },
+  "facebook": {
+   "ok": true,
+   "id": "1610477555472993_122120568111546038",
+   "url": "https://www.facebook.com/1610477555472993_122120568111546038",
+   "at": "2026-12-21T09:04:36+05:30"
+  },
+  "linkedin": {
+   "ok": true,
+   "id": "urn:li:share:7540620802275274752",
+   "url": "https://www.linkedin.com/feed/update/urn:li:share:7540620802275274752/",
+   "at": "2026-12-21T09:04:36+05:30"
+  }
  }
 }
