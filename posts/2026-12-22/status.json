@@ -325,5 +325,60 @@
    "url": "https://www.linkedin.com/feed/update/urn:li:share:7541133084180553728/",
    "at": "2026-12-22T19:00:00+05:30"
   }
+ },
+ "short": {
+  "instagram": {
+   "ok": true,
+   "id": "17986213521133410",
+   "url": "https://www.instagram.com/p/DhQRcvmJedV/",
+   "at": "2026-12-22T20:01:00+05:30"
+  },
+  "instagram_story": {
+   "ok": true,
+   "id": "17921266458500210",
+   "at": "2026-12-22T20:01:00+05:30"
+  },
+  "facebook": {
+   "ok": true,
+   "id": "1610477555472993_122120973429546038",
+   "url": "https://www.facebook.com/1610477555472993_122120973429546038",
+   "at": "2026-12-22T20:01:00+05:30"
+  },
+  "linkedin": {
+   "ok": true,
+   "id": "urn:li:share:7541148432435052544",
+   "url": "https://www.linkedin.com/feed/update/urn:li:share:7541148432435052544/",
+   "at": "2026-12-22T20:01:00+05:30"
+  },
+  "instagram_reel": {
+   "ok": false,
+   "error": "Reel upload failed: b'{\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}'",
+   "at": "2026-12-22T20:01:00+05:30"
+  },
+  "youtube": {
+   "ok": true,
+   "id": "ppFCPh9XK-g",
+   "url": "https://youtube.com/shorts/ppFCPh9XK-g",
+   "privacy": "public",
+   "at": "2026-12-22T20:01:00+05:30"
+  }
+ },
+ "news_822677": {
+  "instagram": {
+   "ok": false,
+   "error": "Instagram API: Only photo or video can be accepted as media type. (code 9004, subcode 2207052)",
+   "at": "2026-12-22T20:02:19+05:30"
+  },
+  "facebook": {
+   "ok": false,
+   "error": "Instagram API: Missing or invalid image file (code 324, subcode 2069019)",
+   "at": "2026-12-22T20:02:19+05:30"
+  },
+  "linkedin": {
+   "ok": true,
+   "id": "urn:li:share:7541148622269083648",
+   "url": "https://www.linkedin.com/feed/update/urn:li:share:7541148622269083648/",
+   "at": "2026-12-22T20:02:17+05:30"
+  }
  }
 }
