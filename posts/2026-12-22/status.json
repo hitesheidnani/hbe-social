@@ -168,5 +168,30 @@
    "privacy": "public",
    "at": "2026-12-22T12:30:34+05:30"
   }
+ },
+ "spotlight": {
+  "instagram": {
+   "ok": true,
+   "id": "18362506105170880",
+   "url": "https://www.instagram.com/p/DhPk_komowJ/",
+   "at": "2026-12-22T13:32:32+05:30"
+  },
+  "instagram_story": {
+   "ok": true,
+   "id": "17959635321294032",
+   "at": "2026-12-22T13:32:32+05:30"
+  },
+  "facebook": {
+   "ok": true,
+   "id": "1610477555472993_122120896239546038",
+   "url": "https://www.facebook.com/1610477555472993_122120896239546038",
+   "at": "2026-12-22T13:32:32+05:30"
+  },
+  "linkedin": {
+   "ok": true,
+   "id": "urn:li:share:7541050653532479488",
+   "url": "https://www.linkedin.com/feed/update/urn:li:share:7541050653532479488/",
+   "at": "2026-12-22T13:32:32+05:30"
+  }
  }
 }
