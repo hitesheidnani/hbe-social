@@ -366,20 +366,52 @@
  },
  "news_41d757": {
   "instagram": {
-   "ok": false,
-   "error": "Instagram API: Only photo or video can be accepted as media type. (code 9004, subcode 2207052)",
-   "at": "2026-12-23T19:08:12+05:30"
+   "ok": true,
+   "id": "18114892241186698",
+   "url": "https://www.instagram.com/p/DhSxXAnDWXa/",
+   "at": "2026-12-23T19:18:19+05:30"
   },
   "facebook": {
-   "ok": false,
-   "error": "Instagram API: Missing or invalid image file (code 324, subcode 2069019)",
-   "at": "2026-12-23T19:08:12+05:30"
+   "ok": true,
+   "id": "1610477555472993_122121216171546038",
+   "url": "https://www.facebook.com/1610477555472993_122121216171546038",
+   "at": "2026-12-23T19:18:19+05:30"
   },
   "linkedin": {
    "ok": true,
    "id": "urn:li:share:7541497389782827008",
    "url": "https://www.linkedin.com/feed/update/urn:li:share:7541497389782827008/",
    "at": "2026-12-23T19:08:09+05:30"
+  },
+  "instagram_story": {
+   "ok": true,
+   "id": "18225016330358535",
+   "at": "2026-12-23T19:18:19+05:30"
+  }
+ },
+ "news_225129": {
+  "instagram": {
+   "ok": true,
+   "id": "17985594441160178",
+   "url": "https://www.instagram.com/p/DhSxZWMFIwI/",
+   "at": "2026-12-23T19:18:39+05:30"
+  },
+  "instagram_story": {
+   "ok": true,
+   "id": "18380623363214621",
+   "at": "2026-12-23T19:18:39+05:30"
+  },
+  "facebook": {
+   "ok": true,
+   "id": "1610477555472993_122121216381546038",
+   "url": "https://www.facebook.com/1610477555472993_122121216381546038",
+   "at": "2026-12-23T19:18:39+05:30"
+  },
+  "linkedin": {
+   "ok": true,
+   "id": "urn:li:share:7541500136636461056",
+   "url": "https://www.linkedin.com/feed/update/urn:li:share:7541500136636461056/",
+   "at": "2026-12-23T19:18:39+05:30"
   }
  }
 }
