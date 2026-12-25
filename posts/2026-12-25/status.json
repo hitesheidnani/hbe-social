@@ -362,5 +362,43 @@
    "url": "https://www.linkedin.com/feed/update/urn:li:share:7542221218792505344/",
    "at": "2026-12-25T19:03:53+05:30"
   }
+ },
+ "short": {
+  "instagram": {
+   "ok": true,
+   "id": "18125865380059555",
+   "url": "https://www.instagram.com/p/DhYAQLEkcq2/",
+   "at": "2026-12-25T20:04:40+05:30"
+  },
+  "instagram_story": {
+   "ok": false,
+   "error": "Instagram API: Media ID is not available (code 9007, subcode 2207027)",
+   "at": "2026-12-25T20:04:40+05:30"
+  },
+  "facebook": {
+   "ok": true,
+   "id": "1610477555472993_122121701457546038",
+   "url": "https://www.facebook.com/1610477555472993_122121701457546038",
+   "at": "2026-12-25T20:04:40+05:30"
+  },
+  "linkedin": {
+   "ok": true,
+   "id": "urn:li:share:7542236458175127552",
+   "url": "https://www.linkedin.com/feed/update/urn:li:share:7542236458175127552/",
+   "at": "2026-12-25T20:04:40+05:30"
+  },
+  "instagram_reel": {
+   "ok": true,
+   "id": "18001797669116598",
+   "url": "https://www.instagram.com/reel/DhYATi0RMM0/",
+   "at": "2026-12-25T20:04:40+05:30"
+  },
+  "youtube": {
+   "ok": true,
+   "id": "SwlfxB-e69s",
+   "url": "https://youtube.com/shorts/SwlfxB-e69s",
+   "privacy": "public",
+   "at": "2026-12-25T20:04:40+05:30"
+  }
  }
 }
