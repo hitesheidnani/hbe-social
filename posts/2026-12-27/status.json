@@ -282,9 +282,10 @@
  },
  "tweet_pm": {
   "instagram": {
-   "ok": false,
-   "error": "Reel upload failed: b'{\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}'",
-   "at": "2026-12-27T18:40:52+05:30"
+   "ok": true,
+   "id": "17916699672596622",
+   "url": "https://www.instagram.com/reel/DhdBenovcVJ/",
+   "at": "2026-12-27T18:51:31+05:30"
   },
   "facebook": {
    "ok": true,
@@ -304,6 +305,11 @@
    "url": "https://youtube.com/shorts/iQapVX-Ys-g",
    "privacy": "public",
    "at": "2026-12-27T18:39:37+05:30"
+  },
+  "instagram_story": {
+   "ok": true,
+   "id": "18161295895537263",
+   "at": "2026-12-27T18:51:31+05:30"
   }
  }
 }
