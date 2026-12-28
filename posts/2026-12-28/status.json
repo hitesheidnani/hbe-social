@@ -105,5 +105,31 @@
    "url": "https://www.linkedin.com/feed/update/urn:li:share:7543187615727140864/",
    "at": "2026-12-28T11:04:12+05:30"
   }
+ },
+ "long": {
+  "instagram": {
+   "ok": false,
+   "error": "Instagram API: An unexpected error has occurred. Please retry your request later. (code 2, subcode None)",
+   "at": "2026-12-28T12:37:27+05:30"
+  },
+  "facebook": {
+   "ok": true,
+   "id": "1610477555472993_122122360749546038",
+   "url": "https://www.facebook.com/1610477555472993_122122360749546038",
+   "at": "2026-12-28T12:35:49+05:30"
+  },
+  "linkedin": {
+   "ok": true,
+   "id": "urn:li:share:7543210779249049601",
+   "url": "https://www.linkedin.com/feed/update/urn:li:share:7543210779249049601/",
+   "at": "2026-12-28T12:35:49+05:30"
+  },
+  "youtube": {
+   "ok": true,
+   "id": "LCA-wiHlhSk",
+   "url": "https://youtube.com/shorts/LCA-wiHlhSk",
+   "privacy": "public",
+   "at": "2026-12-28T12:35:49+05:30"
+  }
  }
 }
