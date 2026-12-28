@@ -108,9 +108,10 @@
  },
  "long": {
   "instagram": {
-   "ok": false,
-   "error": "Instagram API: An unexpected error has occurred. Please retry your request later. (code 2, subcode None)",
-   "at": "2026-12-28T12:37:27+05:30"
+   "ok": true,
+   "id": "17921249682589833",
+   "url": "https://www.instagram.com/p/Dhe8sBTlD_6/",
+   "at": "2026-12-28T12:48:12+05:30"
   },
   "facebook": {
    "ok": true,
@@ -130,6 +131,16 @@
    "url": "https://youtube.com/shorts/LCA-wiHlhSk",
    "privacy": "public",
    "at": "2026-12-28T12:35:49+05:30"
+  },
+  "instagram_story": {
+   "ok": true,
+   "id": "18073537631795293",
+   "at": "2026-12-28T12:48:12+05:30"
+  },
+  "instagram_reel": {
+   "ok": false,
+   "error": "Reel upload failed: b'{\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}'",
+   "at": "2026-12-28T12:48:12+05:30"
   }
  }
 }
