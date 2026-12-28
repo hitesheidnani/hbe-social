@@ -142,5 +142,30 @@
    "error": "Reel upload failed: b'{\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}'",
    "at": "2026-12-28T12:48:12+05:30"
   }
+ },
+ "spotlight": {
+  "instagram": {
+   "ok": true,
+   "id": "18033565502696820",
+   "url": "https://www.instagram.com/p/DhfCkq-IdWf/",
+   "at": "2026-12-28T13:39:37+05:30"
+  },
+  "instagram_story": {
+   "ok": true,
+   "id": "18447030859197219",
+   "at": "2026-12-28T13:39:37+05:30"
+  },
+  "facebook": {
+   "ok": true,
+   "id": "1610477555472993_122122368753546038",
+   "url": "https://www.facebook.com/1610477555472993_122122368753546038",
+   "at": "2026-12-28T13:39:37+05:30"
+  },
+  "linkedin": {
+   "ok": true,
+   "id": "urn:li:share:7543226777939349504",
+   "url": "https://www.linkedin.com/feed/update/urn:li:share:7543226777939349504/",
+   "at": "2026-12-28T13:39:37+05:30"
+  }
  }
 }
