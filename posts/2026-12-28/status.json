@@ -80,5 +80,30 @@
    "id": "18142585498730250",
    "at": "2026-12-28T10:03:25+05:30"
   }
+ },
+ "market": {
+  "instagram": {
+   "ok": true,
+   "id": "18052349468830587",
+   "url": "https://www.instagram.com/p/DhewyTcnwmC/",
+   "at": "2026-12-28T11:04:12+05:30"
+  },
+  "instagram_story": {
+   "ok": true,
+   "id": "17899300128437009",
+   "at": "2026-12-28T11:04:12+05:30"
+  },
+  "facebook": {
+   "ok": true,
+   "id": "1610477555472993_122122343637546038",
+   "url": "https://www.facebook.com/1610477555472993_122122343637546038",
+   "at": "2026-12-28T11:04:12+05:30"
+  },
+  "linkedin": {
+   "ok": true,
+   "id": "urn:li:share:7543187615727140864",
+   "url": "https://www.linkedin.com/feed/update/urn:li:share:7543187615727140864/",
+   "at": "2026-12-28T11:04:12+05:30"
+  }
  }
 }
