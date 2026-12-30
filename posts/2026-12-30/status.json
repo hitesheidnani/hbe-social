@@ -267,5 +267,48 @@
    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7543973497526685696/",
    "at": "2026-12-30T15:06:22+05:30"
   }
+ },
+ "factor": {
+  "instagram": {
+   "ok": true,
+   "id": "17967724877997461",
+   "url": "https://www.instagram.com/p/DhkdG6xjaO1/",
+   "at": "2026-12-30T16:07:42+05:30"
+  },
+  "instagram_story": {
+   "ok": false,
+   "error": "Instagram API: Media ID is not available (code 9007, subcode 2207027)",
+   "at": "2026-12-30T16:07:42+05:30"
+  },
+  "facebook": {
+   "ok": true,
+   "id": "1610477555472993_122122860201546038",
+   "url": "https://www.facebook.com/1610477555472993_122122860201546038",
+   "at": "2026-12-30T16:07:42+05:30"
+  },
+  "linkedin": {
+   "ok": true,
+   "id": "urn:li:share:7543988767011782656",
+   "url": "https://www.linkedin.com/feed/update/urn:li:share:7543988767011782656/",
+   "at": "2026-12-30T16:07:42+05:30"
+  }
+ },
+ "news_c35dcd": {
+  "instagram": {
+   "ok": false,
+   "error": "Instagram API: Only photo or video can be accepted as media type. (code 9004, subcode 2207052)",
+   "at": "2026-12-30T16:08:04+05:30"
+  },
+  "facebook": {
+   "ok": false,
+   "error": "Instagram API: Missing or invalid image file (code 324, subcode 2069019)",
+   "at": "2026-12-30T16:08:04+05:30"
+  },
+  "linkedin": {
+   "ok": true,
+   "id": "urn:li:share:7543988774939152385",
+   "url": "https://www.linkedin.com/feed/update/urn:li:share:7543988774939152385/",
+   "at": "2026-12-30T16:08:02+05:30"
+  }
  }
 }
