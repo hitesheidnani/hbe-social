@@ -380,5 +380,37 @@
    "error": "Instagram API: The requested resource does not exist (code 24, subcode 2207006)",
    "at": "2026-12-30T18:10:31+05:30"
   }
+ },
+ "tweet_pm": {
+  "instagram": {
+   "ok": true,
+   "id": "17973627720212069",
+   "url": "https://www.instagram.com/reel/DhktlGSJW2d/",
+   "at": "2026-12-30T18:31:34+05:30"
+  },
+  "instagram_story": {
+   "ok": true,
+   "id": "18219821377364177",
+   "at": "2026-12-30T18:31:34+05:30"
+  },
+  "facebook": {
+   "ok": true,
+   "id": "1610477555472993_122122888257546038",
+   "url": "https://www.facebook.com/1610477555472993_122122888257546038",
+   "at": "2026-12-30T18:31:34+05:30"
+  },
+  "linkedin": {
+   "ok": true,
+   "id": "urn:li:share:7544025121347297280",
+   "url": "https://www.linkedin.com/feed/update/urn:li:share:7544025121347297280/",
+   "at": "2026-12-30T18:31:34+05:30"
+  },
+  "youtube": {
+   "ok": true,
+   "id": "fsO7hlKnU1s",
+   "url": "https://youtube.com/shorts/fsO7hlKnU1s",
+   "privacy": "public",
+   "at": "2026-12-30T18:31:34+05:30"
+  }
  }
 }
