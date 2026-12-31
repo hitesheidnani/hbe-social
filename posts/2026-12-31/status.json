@@ -218,5 +218,30 @@
    "url": "https://www.linkedin.com/feed/update/urn:li:share:7544313795930914816/",
    "at": "2026-12-31T13:39:09+05:30"
   }
+ },
+ "edu": {
+  "instagram": {
+   "ok": true,
+   "id": "18085777586755719",
+   "url": "https://www.instagram.com/p/Dhm6P8rjcV4/",
+   "at": "2026-12-31T15:00:49+05:30"
+  },
+  "instagram_story": {
+   "ok": true,
+   "id": "18142906432734301",
+   "at": "2026-12-31T15:00:49+05:30"
+  },
+  "facebook": {
+   "ok": true,
+   "id": "1610477555472993_122123098017546038",
+   "url": "https://www.facebook.com/1610477555472993_122123098017546038",
+   "at": "2026-12-31T15:00:49+05:30"
+  },
+  "linkedin": {
+   "ok": true,
+   "id": "urn:li:share:7544334359504297984",
+   "url": "https://www.linkedin.com/feed/update/urn:li:share:7544334359504297984/",
+   "at": "2026-12-31T15:00:49+05:30"
+  }
  }
 }
