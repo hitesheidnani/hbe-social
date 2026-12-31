@@ -296,20 +296,53 @@
  },
  "news_d622dd": {
   "instagram": {
-   "ok": false,
-   "error": "Instagram API: Only photo or video can be accepted as media type. (code 9004, subcode 2207052)",
-   "at": "2026-12-31T18:23:14+05:30"
+   "ok": true,
+   "id": "18158849008548011",
+   "url": "https://www.instagram.com/p/DhnSkSkDCN4/",
+   "at": "2026-12-31T18:33:18+05:30"
   },
   "facebook": {
-   "ok": false,
-   "error": "Instagram API: Missing or invalid image file (code 324, subcode 2069019)",
-   "at": "2026-12-31T18:23:14+05:30"
+   "ok": true,
+   "id": "1610477555472993_122123137509546038",
+   "url": "https://www.facebook.com/1610477555472993_122123137509546038",
+   "at": "2026-12-31T18:33:18+05:30"
   },
   "linkedin": {
    "ok": true,
    "id": "urn:li:share:7544385176609382400",
    "url": "https://www.linkedin.com/feed/update/urn:li:share:7544385176609382400/",
    "at": "2026-12-31T18:23:12+05:30"
+  },
+  "instagram_story": {
+   "ok": true,
+   "id": "18239817322324706",
+   "at": "2026-12-31T18:33:18+05:30"
+  }
+ },
+ "tweet_pm": {
+  "instagram": {
+   "ok": false,
+   "error": "Reel upload failed: b'{\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}'",
+   "at": "2026-12-31T18:34:22+05:30"
+  },
+  "facebook": {
+   "ok": true,
+   "id": "1610477555472993_122123137827546038",
+   "url": "https://www.facebook.com/1610477555472993_122123137827546038",
+   "at": "2026-12-31T18:33:42+05:30"
+  },
+  "linkedin": {
+   "ok": true,
+   "id": "urn:li:share:7544387973212086273",
+   "url": "https://www.linkedin.com/feed/update/urn:li:share:7544387973212086273/",
+   "at": "2026-12-31T18:33:42+05:30"
+  },
+  "youtube": {
+   "ok": true,
+   "id": "TpZG86ao6aQ",
+   "url": "https://youtube.com/shorts/TpZG86ao6aQ",
+   "privacy": "public",
+   "at": "2026-12-31T18:33:42+05:30"
   }
  }
 }
